@@ -82,7 +82,7 @@ Make sure you forward the ports when running the container:
 You can adjust the host side as needed.  
 If you require the application to bind to different ports due to a different networking structure - let me know, make an issue, it can be changed if needed.
 
-## Docker run command
+## Docker run commands
 
 Adjust them to your configuration as explained above.
 
