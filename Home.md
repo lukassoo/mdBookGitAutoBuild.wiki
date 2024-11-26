@@ -84,6 +84,8 @@ If you require the application to bind to different ports due to a different net
 
 ## Docker run command
 
+Adjust them to your configuration as explained above.
+
 In case you want to use interval updates:
 
     docker run -d --name mdBookGitAutoBuilder \
