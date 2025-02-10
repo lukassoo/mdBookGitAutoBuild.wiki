@@ -44,6 +44,8 @@ There is also no unnecessary pulling when nothing happens for a long time.
 
 - USE_WEB_HOOK='1' - Enables webhook based updates
 
+**The web hook will listen on port 8080 at the "/hook" path**
+
 ## Target repository
 
 To set the target repository you also define an environment variable.  
@@ -109,3 +111,5 @@ In case you want to use webhook updates:
     lukassoo/mdbook-git-auto-build:latest
 
 (--restart unless-stopped - makes sure the container gets back up after a system reboot)
+
+**The web hook will listen on port 8080 at the "/hook" path**
